@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := cond .IsHome (printf "%s | Aerospace engineering, University of Kansas" site.Title) (printf "%s | %s" .Title site.Title) -}}
+{{ $desc := .Params.description | default site.Params.description -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ .Permalink }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+<link rel="stylesheet" href="{{ "style.css" | relURL }}">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body{{ if .IsHome }} class="home"{{ end }}>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Pages">
+<a class="name" href="{{ site.Home.RelPermalink }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ site.Title }}</a>
+{{ range site.RegularPages.ByWeight }}<a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ .Title }}</a>
+{{ end }}<button id="theme" type="button" aria-label="Switch between light and dark" title="Switch between light and dark">{{ partial "icons/circle-half-stroke.svg" . }}</button>
+</nav></header>
+<div class="layout">
+<aside>
+{{ if fileExists (printf "static/%s" site.Params.photo) }}<img src="{{ site.Params.photo | relURL }}" width="600" height="600" alt="{{ site.Title }}">{{ end }}
+<div class="who"><p class="author">{{ site.Title }}</p><p>{{ site.Params.role }}</p></div>
+<ul>
+<li>{{ partial "icons/location-dot.svg" . }}{{ site.Params.city }}</li>
+<li>{{ partial "icons/building-columns.svg" . }}{{ site.Params.school }}</li>
+{{ if fileExists (printf "static/%s" site.Params.cv) }}<li><a href="{{ site.Params.cv | relURL }}">{{ partial "icons/file-lines.svg" . }}CV (PDF)</a></li>{{ end }}
+{{ range site.Params.links }}<li class="{{ .icon }}"><a href="{{ .url | safeURL }}">{{ partial (printf "icons/%s.svg" .icon) . }}{{ .name }}</a></li>
+{{ end }}</ul>
+</aside>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+</div>
+<footer><p>&copy; {{ now.Year }} {{ site.Title }}. {{ site.Params.note }}.</p></footer>
+<script>
+document.getElementById("theme").onclick=()=>{
+  const r=document.documentElement,dark=r.dataset.theme==="dark";
+  r.dataset.theme=dark?"light":"dark";
+  try{localStorage.setItem("theme",r.dataset.theme)}catch(e){}
+};
+</script>
+</body>
+</html>

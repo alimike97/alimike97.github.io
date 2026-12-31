@@ -1,0 +1,7 @@
+/public/
+/resources/
+.hugo_build.lock
+.DS_Store
+
+# Full-size source photo (contains camera metadata); the site uses static/images/photo.jpg
+/assets/profile-original.png

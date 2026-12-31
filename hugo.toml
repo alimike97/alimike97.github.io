@@ -1,0 +1,44 @@
+baseURL = "https://alimike97.github.io/"
+locale = "en-us"
+title = "Ali Mohaghegh"
+relativeURLs = true
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "RSS", "section"]
+
+[markup.goldmark.parser.attribute]
+block = true
+
+[params]
+description = "Ali Mohaghegh, aerospace engineering Ph.D. candidate at the University of Kansas, working on reduced-order modeling, scientific machine learning and CFD for rotating detonation engines."
+role = "Ph.D. candidate, Aerospace Engineering"
+school = "University of Kansas"
+city = "Lawrence, Kansas"
+note = "Open to relocation"
+# Both files are optional: each appears on the site once it exists in static/.
+photo = "images/photo.jpg"
+cv = "Ali_Mohaghegh_CV.pdf"
+
+[[params.links]]
+name = "Email"
+icon = "envelope"
+url = "mailto:ali.mohaghegh@ku.edu"
+
+[[params.links]]
+name = "Google Scholar"
+icon = "google-scholar"
+url = "https://scholar.google.com/citations?user=KBE0kt8AAAAJ&hl=en"
+
+[[params.links]]
+name = "ORCID"
+icon = "orcid"
+url = "https://orcid.org/0009-0009-9321-5134"
+
+[[params.links]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/alimike97"
+
+[[params.links]]
+name = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/ali-mohaghegh-b6a552150/"
