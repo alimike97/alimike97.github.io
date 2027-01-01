@@ -1,6 +1,6 @@
 ---
 title: "Services & Skills"
-weight: 4
+weight: 5
 description: "Professional service, skills, talks and awards of Ali Mohaghegh."
 ---
 

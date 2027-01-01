@@ -1,7 +1,7 @@
 ---
 title: "Experience"
-weight: 3
-description: "Research and industry experience and education of Ali Mohaghegh."
+weight: 4
+description: "Research and industry experience of Ali Mohaghegh."
 ---
 
 # Experience
@@ -57,23 +57,3 @@ Jun. 2020 to Sep. 2020
 {.meta}
 
 Non-destructive testing, wheel and brake overhaul, and observation of heavy maintenance checks on MD-80, Boeing 737 and Airbus A320 aircraft.
-
-## Education
-
-### Ph.D., Aerospace Engineering
-
-University of Kansas\
-Jan. 2023 to Dec. 2027 (expected)
-{.meta}
-
-### M.Eng., Aerospace Engineering
-
-University of Kansas\
-Jan. 2023 to Dec. 2025
-{.meta}
-
-### B.S., Aerospace Engineering
-
-Middle East Technical University, Turkey\
-Feb. 2017 to Jul. 2021
-{.meta}

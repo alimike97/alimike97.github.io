@@ -6,7 +6,9 @@ title: "About Me"
 
 I am an aerospace engineering Ph.D. candidate at the [University of Kansas](https://ku.edu/), in the Computational AeroPropulsion Laboratory. I build reduced-order models that make high-fidelity simulations of high-speed reacting flows run faster, with a focus on rotating detonation engines for next-generation rocket propulsion. My research is funded by the Air Force Office of Scientific Research.
 
-Before my Ph.D., I worked on aircraft performance, flight dynamics and flight-test analysis at the UAV manufacturer Baykar. I received my B.S. from [Middle East Technical University (METU)](https://www.metu.edu.tr/).
+Before my Ph.D., I worked on aircraft performance, flight dynamics and flight-test analysis at the UAV manufacturer Baykar.
+
+I hold an M.Eng. in aerospace engineering from the University of Kansas and a B.S. in aerospace engineering from [Middle East Technical University (METU)](https://www.metu.edu.tr/).
 
 # Research Interests
 

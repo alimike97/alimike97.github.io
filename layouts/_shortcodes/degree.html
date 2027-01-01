@@ -1,0 +1,4 @@
+<div class="degree">
+<a href="{{ .Get "link" }}"><img src="{{ .Get "logo" | relURL }}" alt="{{ .Get "school" }}"></a>
+<div>{{ .Inner | .Page.RenderString (dict "display" "block") }}</div>
+</div>

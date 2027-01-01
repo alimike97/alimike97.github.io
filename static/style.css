@@ -50,6 +50,12 @@ dt{font:.85rem/1.6 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color:
 .home dt::before{content:"";position:absolute;left:5px;top:0;bottom:0;width:1px;background:var(--dot)}
 .home dt::after{content:"";position:absolute;left:1px;top:13px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--dot)}
 
+.degree{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:center;padding-block:20px;border-bottom:1px solid var(--rule)}
+.degree a{display:block;height:96px;padding:12px;background:#fff;border:1px solid var(--rule);border-radius:6px}
+.degree img{display:block;width:100%;height:100%;object-fit:contain}
+.degree h2{font-size:1.1rem;margin:0 0 4px}
+.degree .meta{margin:0}
+
 footer{background:var(--foot);border-top:1px solid var(--rule);color:var(--muted);font-size:.8rem;padding-block:22px}
 footer p{margin-block:0}
 
@@ -65,6 +71,7 @@ aside ul{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 18px;margin-top:10px
 aside .icon{margin-right:6px}
 }
 @media(max-width:520px){
+.degree{grid-template-columns:96px minmax(0,1fr);gap:16px}.degree a{height:72px;padding:8px}
 body:not(.home) dl{grid-template-columns:minmax(0,1fr)}
 body:not(.home) dt{border:0;padding-bottom:0}body:not(.home) dd{padding-top:2px}
 }
