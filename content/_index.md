@@ -20,8 +20,8 @@ I hold an M.Eng. in aerospace engineering from the University of Kansas and a B.
 
 # News
 
-2027
-: Presenting at AIAA SciTech on a feature-preserving ensemble Kalman filter for flows with shocks.
+<!-- 2027 -->
+<!-- : Presenting at AIAA SciTech on a feature-preserving ensemble Kalman filter for flows with shocks. -->
 
 2026
 : Self-adaptive reduced-order modeling work selected for the Aerospace America Year in Review by the AIAA Propellants and Combustion Technical Committee.

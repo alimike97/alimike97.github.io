@@ -13,7 +13,7 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
-<link rel="stylesheet" href="{{ "style.css" | relURL }}">
+<link rel="stylesheet" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | printf "%.8s" }}">
 <script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body{{ if .IsHome }} class="home"{{ end }}>
@@ -25,7 +25,7 @@
 </nav></header>
 <div class="layout">
 <aside>
-{{ if fileExists (printf "static/%s" site.Params.photo) }}<img src="{{ site.Params.photo | relURL }}" width="600" height="600" alt="{{ site.Title }}">{{ end }}
+{{ if fileExists (printf "static/%s" site.Params.photo) }}<img src="{{ site.Params.photo | relURL }}?v={{ readFile (printf "static/%s" site.Params.photo) | md5 | printf "%.8s" }}" width="600" height="600" alt="{{ site.Title }}">{{ end }}
 <div class="who"><p class="author">{{ site.Title }}</p><p>{{ site.Params.role }}</p></div>
 <ul>
 <li>{{ partial "icons/location-dot.svg" . }}{{ site.Params.city }}</li>
